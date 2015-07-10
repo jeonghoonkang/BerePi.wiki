@@ -1,6 +1,5 @@
 - Prepare
   1. Download prepared image file
-   - download
      - Why use this pre-setting image ?
        - This image includes BerePi source code to run CO2, SHT2x, LCD, LED...
        - Also, required python packages pre-installed, requests, twisted, pip, I2C...
