@@ -33,6 +33,7 @@
      - Pasword : tinyos  
   1. `sudo raspi-config` will give you graphical tool
    - Expand SD memory size to use maximum capacity
+     - Download Image file was generated for 4G SD card memory, without expand this, we will just use 4G Byte disk memory. Thus this expand process should be done every new install SD card. 
 ![Expand SD memory](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/expand_sd.png)   
    - Change Hostname which you want 
 ![Advanced stting](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/advanced.png)
