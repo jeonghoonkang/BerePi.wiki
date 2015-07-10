@@ -4,7 +4,7 @@
   - `svn up`
 ![svn](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/svn_up.png) 
 
-## Run BerePi Sensor
+## Run BereCO2 Sensor
  - `cd /home/pi/devel/BerePi/apps/sdb`
  - `sudo python sdb.py`
 
