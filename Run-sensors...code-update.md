@@ -1,4 +1,4 @@
-## code update
+## Code update
   - `cd /home/pi/devel/BerePi/`
   - `svn up`
 ![svn](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/svn_up.png) 
@@ -10,8 +10,6 @@
 
 ## Index
 
-[[Follow next step | Run-sensors...code-update]]
-
-[[Previous step |Setup-SD-Card-memory...OS-installation ]]
+[[Previous step |BerePi...Network-Setup ]]
 
 [[to the Home | How-to...BerePi]]
