@@ -1,4 +1,4 @@
-- Prepare
+## Prepare
   1. Download prepared image file
      - Why use this pre-setting image ?
        - This image includes BerePi source code to run CO2, SHT2x, LCD, LED...
@@ -12,7 +12,7 @@
    - Follow **ApplePi Baker** image writer instruction, [ApplePi Image Writer](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
    - or Shell command-line SD card write, [Mac OSX command-line SD Card ](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
 
-- Setup cables and power up
+## Setup cables and power up
   1. Insert SD Card to RaspberryPi 
   1. Connect RaspberryPi with Laptop LAN port
    - Be sure connect LAN cable, before power up RaspberryPi  
@@ -20,14 +20,14 @@
   1. Power UP
    - Plug Micro USB cable to supply power to RaspberryPi
 
-- Check network connection
+## Check network connection
   1. Ping to RaspberryPi from Laptop
 ![Ping](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/ping_login.jpg) 
    - `ping 169.254.0.2`
    -  169.254.0.2 is pre-defined fixed IP address for Direct LAN connect 
    - if Ping is not working, try to turn off Wi-Fi connection to Internet, make LAN connection alone without other network
 
-- Log-in to RaspberryPi & init setup
+## Log-in to RaspberryPi & init setup
   1. `ssh pi@169.254.0.2`
      - ID : pi
      - Pasword : tinyos  
