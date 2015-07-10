@@ -5,4 +5,4 @@
 
 [[Previous step |Setup-SD-Card-memory...OS-installation ]]
 
-[[to the Home | How-to...-BerePi]]
+[[to the Home | How-to...BerePi]]
