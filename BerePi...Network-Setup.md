@@ -22,7 +22,7 @@
     - now, you can use eth0 169.254.0.2 & wlan0 10.255.11.155 (screen shot) at the same time
 ![service restart](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/service_networking.png)
 
-## for the detail of Direct LAN connection using 169.254.0.2
+## Detail of Direct LAN connection using 169.254.0.2
   - It comes from [MELTWATER'S RASPBERRY PI HARDWARE](https://pihw.wordpress.com/guides/direct-network-connection/)
   - It is very convinient to use RaspberryPi without HDMI Monitor and Keyboard
   - But be careful to connect to the Wi-Fi AP
@@ -35,6 +35,9 @@
       - dwc_otg.lpm_enable=0 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline rootwait ip=169.254.0.2
       - delete last part, and keep this 1-line, sometimes, editor make this break 2-lines
       - `dwc_otg.lpm_enable=0 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline rootwait`
+   - Just edit any machine you want
+     - in the RaspberryPi shell you can use vim to edit /boot/cmdline.txt
+     - Mac OSX or Windows, just use SD card reader to connect Host OS, and edit with Unix-style editor, Mac Vim, Win32 Vim... 
 
 ## Index
 
