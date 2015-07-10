@@ -1,12 +1,12 @@
 ## Code update
+  - log-in to RaspbrerryPi
   - `cd /home/pi/devel/BerePi/`
   - `svn up`
 ![svn](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/svn_up.png) 
 
 ## Run BerePi Sensor
-
- - log-in to RaspbrerryPi
- - cd and Run
+ - `cd /home/pi/devel/BerePi/apps/sdb`
+ - `sudo python sdb.py`
 
 ## Index
 
