@@ -42,3 +42,4 @@
 
 ## Next Step
 [[Follow next step | BerePi...Network-Setup]]
+[[Home | How-to...-BerePi]]
