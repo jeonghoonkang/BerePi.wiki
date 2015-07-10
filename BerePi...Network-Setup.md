@@ -3,6 +3,7 @@
 - Check current network status
   - `ifconfig` shows network information
   - `ip addr show` gives IP address  
+![ifconfig](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/ifconfig.png) 
 
 - Wi-Fi setting
 
