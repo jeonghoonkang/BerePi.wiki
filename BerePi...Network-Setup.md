@@ -1,12 +1,16 @@
 ## BerePi Network setup
 
 - Check current network status
-  - `ifconfig` shows network information
-  - `ip addr show` gives IP address  
+  1. `ifconfig` shows network information
+  1. `ip addr show` gives IP address  
 ![ifconfig](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/ifconfig.png) 
 
 - Wi-Fi setting
-
+  1. plug in Wi-Fi dongle in to the USB port of RaspberryPi
+  1. edit /etc/network/interfaces, `sudo vim /etc/network/interfaces`
+![vim interfaces](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/interfaces.png)
+  1. use one at a time, OPEN mode or WPA mode
+     - 
 ## Index
 [[Follow next step | BerePi...Network-Setup]]
 
