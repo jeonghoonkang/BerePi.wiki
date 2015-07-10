@@ -43,5 +43,5 @@
 ## Index
 [[Follow next step | BerePi...Network-Setup]]
 
-[[to the Home | How-to...-BerePi]]
+[[to the Home | How-to...BerePi]]
 
