@@ -32,5 +32,12 @@
    - `ssh pi@169.254.0.2`
      - ID : pi
      - Pasword : tinyos  
-  1. Expand SD memory size to use maximum capacity
-  1. Change Hostname
+  1. `sudo raspi-config` will give you graphical tool
+    - Expand SD memory size to use maximum capacity
+![Expand SD memory](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/expand.jpg)   
+    - Change Hostname which you want
+![Advanced stting](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/advanced.jpg)   
+![hostname](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/hostname.jpg)   
+
+
+    
