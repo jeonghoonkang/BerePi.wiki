@@ -1,6 +1,7 @@
 - Prepare
   1. Download prepared image file
    - download
+     
      `wget http://125.7.128.54:8070/wordpress/pub/devel/raspi/raspi_4G_2015_0707.zip`
    - `unzip raspi_4G_2015_0707.zip` will give raspi_4G_2015_0707.img
 ![Download Image](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/download_image.png)
@@ -17,8 +18,12 @@
   1. Power UP
    - Plug Micro USB cable to supply power to RaspberryPi
 
-- Check network connect
+- Check network connection
   1. Ping to RaspberryPi from Laptop
+![Ping](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/ping&login.jpg) 
+   - `ping 169.254.0.2`
+   -  169.254.0.2 is pre-defined fixed IP address for Direct LAN connect 
+   - if Ping is not working, try `Turn off Wi-Fi connection to Internet`, make LAN connection alone without other network
   1. Log in
    - ID : pi
    - Pasword : tinyos  
