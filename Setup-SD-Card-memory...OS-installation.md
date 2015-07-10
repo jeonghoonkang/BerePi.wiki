@@ -13,7 +13,6 @@
   1. Insert SD Card to RaspberryPi 
   1. Connect RaspberryPi with Laptop LAN port
    - Be sure connect LAN cable, before power up RaspberryPi  
-
 ![connect raspi](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/connect_raspi_laptop.jpg) 
   1. Power UP
    - Plug Micro USB cable to supply power to RaspberryPi
