@@ -1,5 +1,9 @@
 - Prepare
   1. Download prepared image file
+   - Why use this pre-setting image ?
+     - This image includes BerePi source code to run CO2, SHT2x, LCD, LED...
+     - Also, required python packages pre-installed, requests, twisted, pip, I2C...
+     - Many of shell config files are all set, /etc/rc.local, /etc/networks/interfaces...
    - download
      
      `wget http://125.7.128.54:8070/wordpress/pub/devel/raspi/raspi_4G_2015_0707.zip`
@@ -23,7 +27,11 @@
    - `ping 169.254.0.2`
    -  169.254.0.2 is pre-defined fixed IP address for Direct LAN connect 
    - if Ping is not working, try `Turn off Wi-Fi connection to Internet`, make LAN connection alone without other network
-  1. Log in
-   - ID : pi
-   - Pasword : tinyos  
 
+- Log-in to RaspberryPi & init setup
+  1. Log in
+   - `ssh pi@169.254.0.2`
+     - ID : pi
+     - Pasword : tinyos  
+  1. Expand SD memory size to use maximum capacity
+  1. Change Hostname
