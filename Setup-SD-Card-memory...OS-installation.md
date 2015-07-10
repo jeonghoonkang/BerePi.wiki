@@ -40,4 +40,5 @@
 ![hostname](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/hostname.png)   
    - Reboot
 
+## Next Step
 [[Follow next step | BerePi...Network-Setup]]
