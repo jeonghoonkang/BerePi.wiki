@@ -6,9 +6,9 @@
 
 1. Copy download file to SD card
    - Follow **ApplePi** image writer instruciton
-     - ![ApplePi Image Writer](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
+     - [ApplePi Image Writer](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
    - or Shell command-line SD card write
-     - ![Mac OSX command-line SD Card ](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
+     - [Mac OSX command-line SD Card ](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
  
 1. Log in
    - ID : pi
