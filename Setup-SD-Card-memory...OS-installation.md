@@ -28,8 +28,7 @@
    - if Ping is not working, try `Turn off Wi-Fi connection to Internet`, make LAN connection alone without other network
 
 - Log-in to RaspberryPi & init setup
-  1. Log in
-   - `ssh pi@169.254.0.2`
+  1. `ssh pi@169.254.0.2`
      - ID : pi
      - Pasword : tinyos  
   1. `sudo raspi-config` will give you graphical tool
