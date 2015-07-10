@@ -39,6 +39,8 @@
 ![Advanced stting](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/advanced.png)
 ![hostname](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/hostname.png)   
    - Reboot `sudo reboot`
+   - After rebooting, you may check `df -h` if expand SD has done well
+![SD capacity](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/df.png)   
 
 ## Index
 [[Follow next step | BerePi...Network-Setup]]
