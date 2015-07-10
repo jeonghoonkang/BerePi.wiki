@@ -24,6 +24,17 @@
 
 - for the detail of Direct LAN connection using 169.254.0.2
   - It comes from [MELTWATER'S RASPBERRY PI HARDWARE](https://pihw.wordpress.com/guides/direct-network-connection/)
+  - It is very convinient to use RaspberryPi without HDMI Monitor and Keyboard
+  - But be careful to connect to the Wi-Fi AP
+  - If you have a lot of RaspberryPi in the same Wi-Fi network using 169.254.0.2 same IP address, you can not control to which log-in RaspberryPi, using `ssh pi@169.254.0.2`
+    - It guides ssh to any of RaspberryPi in the Wi-Fi network. All the pre-setting SD Card image has same ID & Password.
+    - You can easily avoid this problem to turn-off Wi-Fi connection in case that you want to use only Direct connection to RaspberryPi
+  - How to delete 169.254.0.2 IP address 
+    - just delete IP address on the /boot/cmdline.txt
+    - `sudo vim /boot/cmdline.txt` 
+      - dwc_otg.lpm_enable=0 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline rootwait ip=169.254.0.2
+      - delete last part, and keep this 1-line, sometimes, editor make this break 2-lines
+      - `dwc_otg.lpm_enable=0 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline rootwait`
 
 ## Index
 
