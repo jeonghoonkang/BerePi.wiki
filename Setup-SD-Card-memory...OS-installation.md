@@ -13,7 +13,7 @@
 1. Inser SD Card to RaspberryPi 
 
 1. Connect RaspberryPi with Labtop LAN port
-   -  ![connect raspi](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/connect_raspi_laptop.png) 
+   -  ![connect raspi](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/connect_raspi_laptop.jpg) 
 1. Log in
    - ID : pi
    - Pasword : tinyos  
