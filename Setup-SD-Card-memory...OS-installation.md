@@ -5,7 +5,7 @@
 ![Download Image](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/download_image.png)
 
 1. Copy download file to SD card
-   - Follow **ApplePi** image writer instruciton
+   - Follow **ApplePi Baker** image writer instruciton
      - [ApplePi Image Writer](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
    - or Shell command-line SD card write
      - [Mac OSX command-line SD Card ](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
