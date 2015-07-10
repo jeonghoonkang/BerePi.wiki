@@ -7,7 +7,7 @@
 
 - Wi-Fi setting
   1. plug in Wi-Fi dongle in to the USB port of RaspberryPi
-![dongle](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/wifi_dongle.png)
+![dongle](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/wifi_dongle.jpg)
   1. edit /etc/network/interfaces, `sudo vim /etc/network/interfaces`
 ![vim interfaces](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/interfaces.png)
   1. un-comment (delete # at the front of each line)
