@@ -4,7 +4,6 @@
      
      `wget http://125.7.128.54:8070/wordpress/pub/devel/raspi/raspi_4G_2015_0707.zip`
    - `unzip raspi_4G_2015_0707.zip` will give raspi_4G_2015_0707.img
-
 ![Download Image](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/download_image.png)
   2. Copy download file to SD card
    - Follow **ApplePi Baker** image writer instruction, [ApplePi Image Writer](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
