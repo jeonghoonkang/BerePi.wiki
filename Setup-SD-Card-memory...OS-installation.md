@@ -25,7 +25,7 @@
 ![Ping](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/ping_login.jpg) 
    - `ping 169.254.0.2`
    -  169.254.0.2 is pre-defined fixed IP address for Direct LAN connect 
-   - if Ping is not working, try `Turn off Wi-Fi connection to Internet`, make LAN connection alone without other network
+   - if Ping is not working, try to turn off Wi-Fi connection to Internet, make LAN connection alone without other network
 
 - Log-in to RaspberryPi & init setup
   1. `ssh pi@169.254.0.2`
