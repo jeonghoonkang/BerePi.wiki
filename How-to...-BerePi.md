@@ -1,6 +1,6 @@
 Instruction for setup and run sensors.
 
-Installation**
+**Installation**
   - [[Setup-SD-Card-memory---OS-installation]]
 
 **Links**
