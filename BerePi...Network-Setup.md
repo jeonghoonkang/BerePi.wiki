@@ -9,8 +9,12 @@
   1. plug in Wi-Fi dongle in to the USB port of RaspberryPi
   1. edit /etc/network/interfaces, `sudo vim /etc/network/interfaces`
 ![vim interfaces](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/interfaces.png)
-  1. use one at a time, OPEN mode or WPA mode
-     - 
+  1. un-comment (delete # at the front of each line)
+    - use one at a time, OPEN mode or WPA mode
+    - fill in SSID and KEY
+    - close vi editor (:wq)
+  1. network restart, type `sudo service networking restart`
+    - or just reboot, type `sudo reboot`
 ## Index
 [[Follow next step | BerePi...Network-Setup]]
 
