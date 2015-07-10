@@ -1,2 +1,2 @@
-### List
-[[SDH Wireless Sensor using RaspberryPi | How-to...BerePi]]
+
+1. [[SDH Wireless Sensor using RaspberryPi | How-to...BerePi]]
