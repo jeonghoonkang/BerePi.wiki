@@ -1,7 +1,7 @@
 Instruction for setup and run sensors.
 
 Installation 
-  -[[Setup-SD-Card-memory---OS-installation]]
+  - [[Setup-SD-Card-memory---OS-installation]]
 
 **Links**
   - https://app.box.com/s/qscp15hatqhipwzbm1dll8cqe0wz60h6
