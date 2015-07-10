@@ -41,8 +41,9 @@
 
 ## Index
 
-[[Follow next step | BerePi...Network-Setup]]
+[[Follow next step | Run-sensors...code-update]]
 
 [[Previous step |Setup-SD-Card-memory...OS-installation ]]
 
 [[to the Home | How-to...BerePi]]
+
