@@ -7,6 +7,7 @@
 
 - Wi-Fi setting
   1. plug in Wi-Fi dongle in to the USB port of RaspberryPi
+![dongle](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/wifi_dongle.png)
   1. edit /etc/network/interfaces, `sudo vim /etc/network/interfaces`
 ![vim interfaces](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/interfaces.png)
   1. un-comment (delete # at the front of each line)
@@ -15,7 +16,9 @@
     - close vi editor (:wq)
   1. network restart, type `sudo service networking restart`
     - or just reboot, type `sudo reboot`
+
 ## Index
+
 [[Follow next step | BerePi...Network-Setup]]
 
 [[Previous step |Setup-SD-Card-memory...OS-installation ]]
