@@ -33,9 +33,9 @@
      - ID : pi
      - Pasword : tinyos  
   1. `sudo raspi-config` will give you graphical tool
-    - Expand SD memory size to use maximum capacity
+   - Expand SD memory size to use maximum capacity
 ![Expand SD memory](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/expand_sd.png)   
-    - Change Hostname which you want 
+   - Change Hostname which you want 
 ![Advanced stting](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/advanced.png)
 ![hostname](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/hostname.png)   
 
