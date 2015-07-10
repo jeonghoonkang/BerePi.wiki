@@ -14,6 +14,8 @@
     - use one at a time, OPEN mode or WPA mode
     - fill in SSID and KEY
     - close vi editor (:wq)
+    - this is example of my Wi-Fi config
+![Wi-Fi setting](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/wifi_config.png)     
   1. network restart, type `sudo service networking restart`
     - or just reboot, type `sudo reboot`
 
