@@ -19,7 +19,6 @@
 
 - Check network connection
   1. Ping to RaspberryPi from Laptop
-
 ![Ping](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/ping_login.jpg) 
    - `ping 169.254.0.2`
    -  169.254.0.2 is pre-defined fixed IP address for Direct LAN connect 
