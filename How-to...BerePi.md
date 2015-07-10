@@ -1,5 +1,3 @@
-Instruction for setup and run sensors.
-
 **Installation and setting steps**
   1. [[Setup-SD-Card-memory...OS-installation]]
   1. [[BerePi...Network-Setup]]
