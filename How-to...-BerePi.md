@@ -1,8 +1,8 @@
 Instruction for setup and run sensors.
 
-**Installation**
-  - [[Setup-SD-Card-memory...OS-installation]]
-  - [[BerePi...Network-Setup]]
+**Installation and setting steps**
+  1. [[Setup-SD-Card-memory...OS-installation]]
+  1. [[BerePi...Network-Setup]]
 
 **Links**
   - https://app.box.com/s/qscp15hatqhipwzbm1dll8cqe0wz60h6
