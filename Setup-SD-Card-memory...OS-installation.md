@@ -18,7 +18,7 @@
    - Be sure connect LAN cable, before power up RaspberryPi  
 ![connect raspi](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/connect_raspi_laptop.jpg) 
   1. Power UP
-   - Plug Micro USB cable to supply power to RaspberryPi
+   - Plug Micro USB cable to supply power port of RaspberryPi
 
 ## Check network connection
   1. Ping to RaspberryPi from Laptop
