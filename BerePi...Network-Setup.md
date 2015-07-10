@@ -18,6 +18,7 @@
 ![Wi-Fi setting](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/wifi_config.png)     
   1. network restart, type `sudo service networking restart`
     - or just reboot, type `sudo reboot`
+![service restart](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/service_networking.png)
 
 ## Index
 
