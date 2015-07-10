@@ -9,7 +9,12 @@
      - [ApplePi Image Writer](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
    - or Shell command-line SD card write
      - [Mac OSX command-line SD Card ](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
- 
+
+1. Inser SD Card to RaspberryPi 
+
+1. Connect RaspberryPi with Labtop LAN port
+   -  ![connect raspi](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/connect_raspi_laptop.png) 
 1. Log in
    - ID : pi
    - Pasword : tinyos  
+
