@@ -18,7 +18,12 @@
 ![Wi-Fi setting](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/wifi_config.png)     
   1. network restart, type `sudo service networking restart`
     - or just reboot, type `sudo reboot`
+    - after restart of networking service, ping 8.8.8.8 to check Internet connection
+    - now, you can use eth0 169.254.0.2 & wlan0 10.255.11.155 (screen shot) at the same time
 ![service restart](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/service_networking.png)
+
+- for the detail of Direct LAN connection using 169.254.0.2
+  - It comes from [MELTWATER'S RASPBERRY PI HARDWARE](https://pihw.wordpress.com/guides/direct-network-connection/)
 
 ## Index
 
