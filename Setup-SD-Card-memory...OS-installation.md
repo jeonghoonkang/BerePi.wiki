@@ -38,6 +38,6 @@
    - Change Hostname which you want 
 ![Advanced stting](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/advanced.png)
 ![hostname](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/hostname.png)   
-
+   - Reboot
 
     
