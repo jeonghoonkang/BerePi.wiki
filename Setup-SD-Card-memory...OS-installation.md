@@ -17,9 +17,10 @@ warning [raspi_4G_2015_0707.zip]:76 extra bytes at beginning or within zipfile (
   - 76 bytes too long (Atari STZip zipfile?  J.H.Holm ZIPSPLIT 1.1 zipfile?).  Compensating...
   inflating: raspi_4G_2015_0707.img  
 note:  didn't find end-of-central-dir signature at end of central dir.
-  (please check that you have transferred or created the zipfile in the
-  appropriate BINARY mode and that you have compiled UnZip properly) 
+(please check that you have transferred or created the zipfile in the
+appropriate BINARY mode and that you have compiled UnZip properly) 
 </pre>
+
   2. Copy download file to SD card
    - Follow **ApplePi Baker** image writer instruction, [ApplePi Image Writer](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
    - or Shell command-line SD card write, [Mac OSX command-line SD Card ](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
