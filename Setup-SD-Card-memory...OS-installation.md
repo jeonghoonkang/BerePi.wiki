@@ -16,8 +16,7 @@ Archive:  raspi_4G_2015_0707.zip
 warning [raspi_4G_2015_0707.zip]:76 extra bytes at beginning or within zipfile (attempting to process anyway) error [raspi_4G_2015_0707.zip]:  reported length of central directory is -76 bytes too long (Atari STZip zipfile?  J.H.Holm ZIPSPLIT 1.1 zipfile?).  Compensating...
   inflating: raspi_4G_2015_0707.img  
 note:  didn't find end-of-central-dir signature at end of central dir.
-(please check that you have transferred or created the zipfile in the
-appropriate BINARY mode and that you have compiled UnZip properly) 
+(please check that you have transferred or created the zipfile in the appropriate BINARY mode and that you have compiled UnZip properly) 
 </pre>
 
   2. Copy download file to SD card
