@@ -21,6 +21,8 @@ note:  didn't find end-of-central-dir signature at end of central dir.
 
   2. Copy download file to SD card
    - Follow **ApplePi Baker** image writer instruction, [ApplePi Image Writer](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
+     - You need uncheck application security option which approves run permission, Internet download application on the Control Panel
+     ![applepi](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/applepi.png)
    - or Shell command-line SD card write, [Mac OSX command-line SD Card ](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
 
 ## Setup cables and power up
@@ -57,4 +59,3 @@ note:  didn't find end-of-central-dir signature at end of central dir.
 [[Follow next step | BerePi...Network-Setup]]
 
 [[to the Home | How-to...BerePi]]
-
