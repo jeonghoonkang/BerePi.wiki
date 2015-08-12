@@ -40,6 +40,7 @@ note:  didn't find end-of-central-dir signature at end of central dir.
    -  169.254.0.2 is pre-defined fixed IP address for Direct LAN connect 
      - if you remove this `odd networking conf.`, after setup all Linux, you can edit /boot/cmdline.txt
      - get rid of words `ip=169.254.0.2`
+       - https://pihw.wordpress.com/guides/direct-network-connection/
    - if Ping is not working, try to turn off Wi-Fi connection to Internet, make LAN connection alone without other network
 
 ## Log-in to RaspberryPi & init setup
