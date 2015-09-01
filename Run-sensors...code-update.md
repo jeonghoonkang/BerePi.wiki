@@ -8,7 +8,7 @@
  - `cd /home/pi/devel/BerePi/apps/sdb`
  - `sudo python sdb.py`
 
-## Installing sTalk 
+## Installing sTalk ( from 2015/08/21, sTalk is preinstalled in the SD Card image)
  - make dir `mkdir stalk_tmp`
  - cd dir `cd stalk_tmp`
  - download installation script `wget https://raw.githubusercontent.com/321core/STALK-INSTALL/master/install-rasberry.sh`
