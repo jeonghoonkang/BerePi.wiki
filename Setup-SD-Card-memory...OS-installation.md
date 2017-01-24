@@ -5,6 +5,7 @@
       - Also, required python packages are pre-installed, such as requests, twisted, pip, I2C...
       - Many of shell config files are all set, /etc/rc.local, /etc/networks/interfaces...
    - Download on the Macbook Terminal
+    - `wget http://cogcom.asuscomm.com:6080/open/raspi_4G_2016_0112.zip`
     - `wget http://125.7.128.54:8070/wordpress/pub/devel/raspi/raspi_4G_2015_0707.zip`
     - if you loose connection, you can continue download, `wget -c` option
    - `unzip raspi_4G_2015_0707.zip` will give raspi_4G_2015_0707.img
