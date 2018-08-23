@@ -5,9 +5,9 @@
       - Also, required python packages are pre-installed, such as requests, twisted, pip, I2C...
       - Many of shell config files are all set, /etc/rc.local, /etc/networks/interfaces...
    - Download on the Macbook Terminal
-    - `wget http://tinyos.asuscomm.com:2081/open/2018_08_hawaii.zip`
-    - `wget http://125.7.128.54:8070/wordpress/pub/devel/raspi/raspi_4G_2015_0707.zip`
-    - if you loose connection, you can continue download, `wget -c` option
+     - `wget http://tinyos.asuscomm.com:2081/open/2018_08_hawaii.zip`
+     - `wget http://125.7.128.54:8070/wordpress/pub/devel/raspi/raspi_4G_2015_0707.zip`
+     - if you loose connection, you can continue download, `wget -c` option
    - `unzip raspi_4G_2015_0707.zip` will give raspi_4G_2015_0707.img
 ![Download Image](https://raw.githubusercontent.com/jeonghoonkang/BerePi/master/files/download_image.png)
     - unzip message but it is working properly
